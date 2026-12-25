@@ -135,4 +135,4 @@ No code was copied from other projects.
 
 ## Presentation video
 
-- Video (Google Drive): **<add the link here; set sharing to "Anyone with the link">**
+- Video (Google Drive, in English, about 6.5 minutes): **[Watch the presentation](https://drive.google.com/file/d/1LOk_GLZt7R_eHxv52jYT0x9UHFF9Aj7F/view?usp=sharing)**
